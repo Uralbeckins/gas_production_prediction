@@ -1,0 +1,5152 @@
+{
+    "RUNSPEC": [
+        "RUNSPEC"
+    ],
+    "TITLE": [
+        "RUNSPEC"
+    ],
+    "REPORTFILE": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "REPORTSCREEN": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "TNAVCTRL": [
+        "RUNSPEC"
+    ],
+    "AIMCTRL": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "FLASHCTRL": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "NEFLASH": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "EXTRAPMS": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "VELDEP": [
+        "RUNSPEC"
+    ],
+    "PHASEID": [
+        "RUNSPEC"
+    ],
+    "TFORM": [
+        "RUNSPEC"
+    ],
+    "IMPORT_PROJECT": [
+        "RUNSPEC"
+    ],
+    "UNIFOUT": [
+        "RUNSPEC"
+    ],
+    "UNIFOUTS": [
+        "RUNSPEC"
+    ],
+    "MULTOUT": [
+        "RUNSPEC"
+    ],
+    "MULTOUTS": [
+        "RUNSPEC"
+    ],
+    "START": [
+        "RUNSPEC"
+    ],
+    "METRIC": [
+        "RUNSPEC"
+    ],
+    "FIELD": [
+        "RUNSPEC"
+    ],
+    "LAB": [
+        "RUNSPEC"
+    ],
+    "BLACKOIL": [
+        "RUNSPEC"
+    ],
+    "DEFINES": [
+        "RUNSPEC"
+    ],
+    "DIMENS": [
+        "RUNSPEC"
+    ],
+    "TABDIMS": [
+        "RUNSPEC"
+    ],
+    "EQLDIMS": [
+        "RUNSPEC"
+    ],
+    "ACTDIMS": [
+        "RUNSPEC"
+    ],
+    "REGDIMS": [
+        "RUNSPEC"
+    ],
+    "VFPIDIMS": [
+        "RUNSPEC"
+    ],
+    "VFPPDIMS": [
+        "RUNSPEC"
+    ],
+    "GPTDIMS": [
+        "RUNSPEC"
+    ],
+    "PIMTDIMS": [
+        "RUNSPEC"
+    ],
+    "ROCKCOMP": [
+        "RUNSPEC"
+    ],
+    "ROCKDIMS": [
+        "RUNSPEC"
+    ],
+    "WELLDIMS": [
+        "RUNSPEC"
+    ],
+    "FAULTDIM": [
+        "RUNSPEC"
+    ],
+    "WSEGDIMS": [
+        "RUNSPEC"
+    ],
+    "HEATDIMS": [
+        "RUNSPEC"
+    ],
+    "UDQDIMS": [
+        "RUNSPEC"
+    ],
+    "UDQPARAM": [
+        "RUNSPEC"
+    ],
+    "UDADIMS": [
+        "RUNSPEC"
+    ],
+    "UDTDIMS": [
+        "RUNSPEC"
+    ],
+    "TCBDIMS": [
+        "RUNSPEC"
+    ],
+    "TRACERS": [
+        "RUNSPEC"
+    ],
+    "TRCOEF": [
+        "RUNSPEC"
+    ],
+    "SURFACT": [
+        "RUNSPEC"
+    ],
+    "SURFACTW": [
+        "RUNSPEC"
+    ],
+    "POLYMER": [
+        "RUNSPEC"
+    ],
+    "ALKALINE": [
+        "RUNSPEC"
+    ],
+    "NONNC": [
+        "RUNSPEC"
+    ],
+    "OIL": [
+        "RUNSPEC"
+    ],
+    "GAS": [
+        "RUNSPEC"
+    ],
+    "WATER": [
+        "RUNSPEC"
+    ],
+    "VAPOIL": [
+        "RUNSPEC"
+    ],
+    "DISGAS": [
+        "RUNSPEC"
+    ],
+    "LIVEOIL": [
+        "RUNSPEC"
+    ],
+    "SOLID": [
+        "RUNSPEC"
+    ],
+    "COMPSOL": [
+        "RUNSPEC"
+    ],
+    "BRINE": [
+        "RUNSPEC"
+    ],
+    "LOWSALT": [
+        "RUNSPEC"
+    ],
+    "ECLMC": [
+        "RUNSPEC"
+    ],
+    "TEMP": [
+        "RUNSPEC"
+    ],
+    "TEMPR": [
+        "RUNSPEC"
+    ],
+    "API": [
+        "RUNSPEC"
+    ],
+    "ASPHALTE": [
+        "RUNSPEC"
+    ],
+    "FOAM": [
+        "RUNSPEC"
+    ],
+    "MISCIBLE": [
+        "RUNSPEC"
+    ],
+    "SOLVENT": [
+        "RUNSPEC"
+    ],
+    "DIFFUSE": [
+        "RUNSPEC"
+    ],
+    "DIFFX": [
+        "EDIT"
+    ],
+    "DIFFY": [
+        "EDIT"
+    ],
+    "DIFFZ": [
+        "EDIT"
+    ],
+    "CART": [
+        "RUNSPEC"
+    ],
+    "SATOPTS": [
+        "RUNSPEC"
+    ],
+    "NUMRES": [
+        "RUNSPEC"
+    ],
+    "KVALUES": [
+        "RUNSPEC"
+    ],
+    "ISGAS": [
+        "RUNSPEC"
+    ],
+    "NOMIX": [
+        "RUNSPEC"
+    ],
+    "INCLUDE": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "PATHS": [
+        "RUNSPEC"
+    ],
+    "IMPLICIT": [
+        "RUNSPEC"
+    ],
+    "DUALPORO": [
+        "RUNSPEC"
+    ],
+    "DUALPERM": [
+        "RUNSPEC"
+    ],
+    "COAL": [
+        "RUNSPEC"
+    ],
+    "GRAVDR": [
+        "RUNSPEC"
+    ],
+    "GRAVDRM": [
+        "RUNSPEC"
+    ],
+    "LGR": [
+        "RUNSPEC"
+    ],
+    "VISCD": [
+        "RUNSPEC"
+    ],
+    "NODPPM": [
+        "RUNSPEC",
+        "GRID"
+    ],
+    "NETWORK": [
+        "RUNSPEC"
+    ],
+    "CO2SOL": [
+        "RUNSPEC"
+    ],
+    "H2SSOL": [
+        "RUNSPEC"
+    ],
+    "COMSOL": [
+        "RUNSPEC"
+    ],
+    "GASSOL": [
+        "RUNSPEC"
+    ],
+    "CO2STORE": [
+        "RUNSPEC"
+    ],
+    "GASWAT": [
+        "RUNSPEC"
+    ],
+    "EQLOPTS": [
+        "RUNSPEC"
+    ],
+    "GRIDOPTS": [
+        "RUNSPEC"
+    ],
+    "FORMOPTS": [
+        "RUNSPEC"
+    ],
+    "NOSIM": [
+        "RUNSPEC"
+    ],
+    "GASFIELD": [
+        "RUNSPEC"
+    ],
+    "GEOMECH": [
+        "RUNSPEC"
+    ],
+    "GEODIMS": [
+        "RUNSPEC"
+    ],
+    "ROCKFAIL": [
+        "RUNSPEC"
+    ],
+    "ROCKFAILOPTS": [
+        "RUNSPEC"
+    ],
+    "RFD_WFRAC": [
+        "RUNSPEC"
+    ],
+    "AIM": [
+        "RUNSPEC"
+    ],
+    "AIMFRAC": [
+        "RUNSPEC"
+    ],
+    "ECHO": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "NOECHO": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "IMPES": [
+        "RUNSPEC"
+    ],
+    "FULLIMP": [
+        "RUNSPEC"
+    ],
+    "HWELLS": [
+        "RUNSPEC"
+    ],
+    "PETOPTS": [
+        "RUNSPEC"
+    ],
+    "PARALLEL": [
+        "RUNSPEC"
+    ],
+    "PARAOPTS": [
+        "RUNSPEC"
+    ],
+    "NPROCX": [
+        "RUNSPEC"
+    ],
+    "NPROCKY": [
+        "RUNSPEC"
+    ],
+    "MESSAGE": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "MESSAGES": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "MSGFILE": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "WARN": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "NOWARN": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "NOWARNEP": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "END": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "ECINIT": [
+        "RUNSPEC"
+    ],
+    "ECDATES": [
+        "RUNSPEC"
+    ],
+    "ECVAL": [
+        "RUNSPEC"
+    ],
+    "EPSP": [
+        "RUNSPEC"
+    ],
+    "SCDPDIMS": [
+        "RUNSPEC"
+    ],
+    "LGRCOPY": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT"
+    ],
+    "BIGMODEL": [
+        "RUNSPEC"
+    ],
+    "JALS": [
+        "RUNSPEC"
+    ],
+    "SKIPSTAB": [
+        "RUNSPEC"
+    ],
+    "LICENSES": [
+        "RUNSPEC"
+    ],
+    "MEMORY": [
+        "RUNSPEC"
+    ],
+    "FMTIN": [
+        "RUNSPEC"
+    ],
+    "FMTSAVE": [
+        "RUNSPEC"
+    ],
+    "MULTIN": [
+        "RUNSPEC"
+    ],
+    "MULTSAVE": [
+        "RUNSPEC"
+    ],
+    "MONITOR": [
+        "RUNSPEC"
+    ],
+    "NOMONITO": [
+        "RUNSPEC"
+    ],
+    "PSPLITX": [
+        "RUNSPEC"
+    ],
+    "PSPLITY": [
+        "RUNSPEC"
+    ],
+    "PSPLITZ": [
+        "RUNSPEC"
+    ],
+    "RPTHMD": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "RPTHMG": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "RPTHMW": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "RPTISOL": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTPROPS": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTREGS": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTRUNSP": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTSCHED": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTSMRY": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTSOL": [
+        "RUNSPEC",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "UNIFIN": [
+        "RUNSPEC"
+    ],
+    "UNIFSAVE": [
+        "RUNSPEC"
+    ],
+    "PVTGEN": [
+        "RUNSPEC"
+    ],
+    "CBMOPTS": [
+        "RUNSPEC"
+    ],
+    "DPCDT": [
+        "RUNSPEC"
+    ],
+    "NODPCDT": [
+        "RUNSPEC"
+    ],
+    "TRACK": [
+        "RUNSPEC"
+    ],
+    "ENDSCALE": [
+        "RUNSPEC"
+    ],
+    "RADIAL": [
+        "RUNSPEC"
+    ],
+    "GMPSTBCD_FACES": [
+        "RUNSPEC"
+    ],
+    "GRID": [
+        "GRID"
+    ],
+    "DX": [
+        "GRID"
+    ],
+    "DY": [
+        "GRID"
+    ],
+    "DZ": [
+        "GRID"
+    ],
+    "DXV": [
+        "GRID"
+    ],
+    "DYV": [
+        "GRID"
+    ],
+    "DZV": [
+        "GRID"
+    ],
+    "TOPS": [
+        "GRID"
+    ],
+    "MIDS": [
+        "GRID"
+    ],
+    "COORD": [
+        "GRID"
+    ],
+    "ZCORN": [
+        "GRID"
+    ],
+    "ADDZCORN": [
+        "GRID"
+    ],
+    "OLDTRAN": [
+        "GRID"
+    ],
+    "NEWTRAN": [
+        "GRID"
+    ],
+    "PERMX": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "PERMY": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "PERMZ": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "PERMMF": [
+        "GRID"
+    ],
+    "MULTX": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTX-": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTY": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTY-": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTZ": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTZ-": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "HMMLTPX": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMLTPY": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMLTPZ": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMLTPXY": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTX": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTY": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTZ": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMLTXY": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTPV": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTX-": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTY-": [
+        "GRID",
+        "EDIT"
+    ],
+    "HMMULTZ-": [
+        "GRID",
+        "EDIT"
+    ],
+    "PORO": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "NTG": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "DZNET": [
+        "GRID"
+    ],
+    "PORV": [
+        "EDIT"
+    ],
+    "MULTPV": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "MULTBV": [
+        "GRID"
+    ],
+    "ACTNUM": [
+        "GRID"
+    ],
+    "REGPATT": [
+        "GRID"
+    ],
+    "MINPV": [
+        "GRID"
+    ],
+    "MINPORV": [
+        "GRID"
+    ],
+    "MINPVV": [
+        "GRID"
+    ],
+    "MINDZNET": [
+        "GRID"
+    ],
+    "MINPVR": [
+        "GRID"
+    ],
+    "MINROCKV": [
+        "GRID"
+    ],
+    "MINRV": [
+        "GRID"
+    ],
+    "PERMAVE": [
+        "GRID"
+    ],
+    "FAULTNNC": [
+        "GRID"
+    ],
+    "FAULTNNC_PROPS": [
+        "GRID"
+    ],
+    "FAULTPROPERTY_EDIT": [
+        "GRID"
+    ],
+    "FAULTS": [
+        "GRID"
+    ],
+    "FAULTSL": [
+        "GRID"
+    ],
+    "MULTFLT": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "THPRESFT": [
+        "GRID"
+    ],
+    "USEFLUX": [
+        "GRID"
+    ],
+    "DUMPFLUX": [
+        "GRID"
+    ],
+    "FLUXREG": [
+        "GRID"
+    ],
+    "FLUXTYPE": [
+        "GRID"
+    ],
+    "DOMAINS": [
+        "GRID"
+    ],
+    "ISOLNUM": [
+        "GRID"
+    ],
+    "SOLVDIRS": [
+        "GRID"
+    ],
+    "RESVNUM": [
+        "GRID"
+    ],
+    "COORDSYS": [
+        "GRID"
+    ],
+    "GDFILE": [
+        "GRID"
+    ],
+    "PETGRID": [
+        "GRID"
+    ],
+    "TRANX": [
+        "EDIT"
+    ],
+    "TRANY": [
+        "EDIT"
+    ],
+    "TRANZ": [
+        "EDIT"
+    ],
+    "MAXTRANZ": [
+        "GRID"
+    ],
+    "NNC": [
+        "GRID"
+    ],
+    "EDITNNC": [
+        "GRID",
+        "EDIT"
+    ],
+    "EDITNNCR": [
+        "GRID",
+        "EDIT"
+    ],
+    "NNCGEN": [
+        "GRID"
+    ],
+    "NNCEXT": [
+        "GRID"
+    ],
+    "MINNNCT": [
+        "GRID"
+    ],
+    "PINCH": [
+        "GRID"
+    ],
+    "PINCHXY": [
+        "GRID"
+    ],
+    "PINCHOUT": [
+        "GRID"
+    ],
+    "PINCHREG": [
+        "GRID"
+    ],
+    "PINCHNUM": [
+        "GRID"
+    ],
+    "NNCSET": [
+        "EDIT"
+    ],
+    "NNCSET_EDIT": [
+        "EDIT"
+    ],
+    "REGIONPROPERTY_EDIT": [
+        "EDIT"
+    ],
+    "JFUNC": [
+        "GRID"
+    ],
+    "JFUNCR": [
+        "GRID"
+    ],
+    "JFPERM": [
+        "GRID"
+    ],
+    "GRIDUNIT": [
+        "GRID"
+    ],
+    "MAPAXES": [
+        "GRID"
+    ],
+    "MAPUNITS": [
+        "GRID"
+    ],
+    "LX": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "LY": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "LZ": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "DPNUM": [
+        "GRID"
+    ],
+    "DPGRID": [
+        "GRID"
+    ],
+    "SIGMA": [
+        "GRID"
+    ],
+    "SIGMAV": [
+        "GRID"
+    ],
+    "LTOSIGMA": [
+        "GRID"
+    ],
+    "SIGMAGD": [
+        "GRID"
+    ],
+    "SIGMAGDV": [
+        "GRID"
+    ],
+    "THCONMF": [
+        "GRID"
+    ],
+    "SIGMATH": [
+        "GRID"
+    ],
+    "MULTMF": [
+        "GRID"
+    ],
+    "DZMTRX": [
+        "GRID"
+    ],
+    "DZMATRIX": [
+        "GRID"
+    ],
+    "DZMTRXV": [
+        "GRID"
+    ],
+    "MULTREGT": [
+        "GRID",
+        "EDIT",
+        "SCHEDULE"
+    ],
+    "IONROCK": [
+        "GRID"
+    ],
+    "ROCKPROP": [
+        "GRID"
+    ],
+    "ROCKCON": [
+        "GRID"
+    ],
+    "ROCKCONT": [
+        "GRID"
+    ],
+    "ROCKFRAC": [
+        "GRID"
+    ],
+    "THCGAS": [
+        "GRID"
+    ],
+    "THCOIL": [
+        "GRID"
+    ],
+    "THCWATER": [
+        "GRID"
+    ],
+    "THCSOLID": [
+        "GRID"
+    ],
+    "THCROCK": [
+        "GRID"
+    ],
+    "THCOCOEF": [
+        "GRID"
+    ],
+    "THCGCOEF": [
+        "GRID"
+    ],
+    "THCWCOEF": [
+        "GRID"
+    ],
+    "THCRCOEF": [
+        "GRID"
+    ],
+    "HEATTX": [
+        "EDIT"
+    ],
+    "HEATTY": [
+        "EDIT"
+    ],
+    "HEATTZ": [
+        "EDIT"
+    ],
+    "SPECGRID": [
+        "GRID"
+    ],
+    "BG_<mask>": [
+        "GRID"
+    ],
+    "CARFIN": [
+        "GRID"
+    ],
+    "CARFINBG": [
+        "GRID"
+    ],
+    "REFINE": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "INNERWIDTH": [
+        "GRID"
+    ],
+    "ENDFIN": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "NXFIN": [
+        "GRID"
+    ],
+    "NYFIN": [
+        "GRID"
+    ],
+    "NZFIN": [
+        "GRID"
+    ],
+    "HXFIN": [
+        "GRID"
+    ],
+    "HYFIN": [
+        "GRID"
+    ],
+    "HZFIN": [
+        "GRID"
+    ],
+    "AMALGAM": [
+        "GRID"
+    ],
+    "COARSEN": [
+        "GRID"
+    ],
+    "UPSCALE_LOGIC": [
+        "GRID"
+    ],
+    "RPTUPSCALE": [
+        "GRID"
+    ],
+    "GRIDFILE": [
+        "GRID"
+    ],
+    "ROCKDEN": [
+        "GRID"
+    ],
+    "IMPORT": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "VISGRID": [
+        "GRID"
+    ],
+    "DIFFMMF": [
+        "GRID"
+    ],
+    "DIFFMX": [
+        "GRID"
+    ],
+    "DIFFMX-": [
+        "GRID"
+    ],
+    "DIFFMY": [
+        "GRID"
+    ],
+    "DIFFMY-": [
+        "GRID"
+    ],
+    "DIFFMZ": [
+        "GRID"
+    ],
+    "DIFFMZ-": [
+        "GRID"
+    ],
+    "INIT": [
+        "GRID"
+    ],
+    "RPTGRID": [
+        "GRID"
+    ],
+    "RPTGRIDL": [
+        "GRID"
+    ],
+    "YOUNGMOD": [
+        "GRID"
+    ],
+    "POISSONR": [
+        "GRID"
+    ],
+    "BIOTC": [
+        "GRID"
+    ],
+    "TENSTR": [
+        "GRID"
+    ],
+    "TAUC": [
+        "GRID"
+    ],
+    "TAUU": [
+        "GRID"
+    ],
+    "COALNUM": [
+        "GRID"
+    ],
+    "CORNERS": [
+        "GRID"
+    ],
+    "DEACDEPT": [
+        "GRID"
+    ],
+    "FRACTURE_PATH": [
+        "GRID"
+    ],
+    "FRACTURE_PLANE": [
+        "GRID"
+    ],
+    "FRACTURE_TEMPLATE": [
+        "GRID"
+    ],
+    "FRACTURE_WELL": [
+        "GRID"
+    ],
+    "FRACTURE_POINTSET_STAGE": [
+        "GRID"
+    ],
+    "FRACTURE_ARITHMETIC": [
+        "GRID"
+    ],
+    "FRACTURE_POINTSET": [
+        "GRID"
+    ],
+    "FRACTURE_POINTSET_VAL": [
+        "GRID"
+    ],
+    "CAMCLAYSLOPE": [
+        "GRID"
+    ],
+    "CAMCLAYYIELDSTR": [
+        "GRID"
+    ],
+    "EDIT": [
+        "EDIT"
+    ],
+    "ARITHMETIC": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "ARITHMETIC_ARRAYS": [
+        "SCHEDULE"
+    ],
+    "BOX": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "ENDBOX": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "ARR": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "WORK": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "IWORK": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "IF": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "IF-THEN-ELSE-ENDIF": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "BLOCK": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "CYLINDER": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "BGFZ_<STAGE>": [
+        "SCHEDULE"
+    ],
+    "BGNFZ_<STAGE>": [
+        "SCHEDULE"
+    ],
+    "STORE": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "SYSTEM": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "INTERPOLATE": [
+        "GRID"
+    ],
+    "MULTIPLY": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "MULTIREG": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "MULTREGP": [
+        "GRID",
+        "EDIT"
+    ],
+    "COPY": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "COPYBOX": [
+        "GRID",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "COPYREG": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "EQUALREG": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "ADD": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "ADDREG": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "EQUALS": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "MAXVALUE": [
+        "GRID",
+        "EDIT",
+        "PROPS"
+    ],
+    "MINVALUE": [
+        "GRID",
+        "EDIT",
+        "PROPS"
+    ],
+    "OPERATE": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "OPERATER": [
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "DEPTH": [
+        "EDIT"
+    ],
+    "REGIONS": [
+        "REGIONS"
+    ],
+    "PVTNUM": [
+        "REGIONS",
+        "SCHEDULE"
+    ],
+    "SATNUM": [
+        "REGIONS",
+        "SCHEDULE"
+    ],
+    "SOLWNUM": [
+        "REGIONS"
+    ],
+    "SURFNUM": [
+        "REGIONS"
+    ],
+    "SURFWNUM": [
+        "REGIONS"
+    ],
+    "LWSLTNUM": [
+        "REGIONS"
+    ],
+    "LSNUM": [
+        "REGIONS"
+    ],
+    "LSLTWNUM": [
+        "REGIONS"
+    ],
+    "IMBNUM": [
+        "PROPS",
+        "REGIONS"
+    ],
+    "MISCNUM": [
+        "REGIONS"
+    ],
+    "EQLNUM": [
+        "REGIONS"
+    ],
+    "FIPNUM": [
+        "REGIONS"
+    ],
+    "FIP": [
+        "REGIONS"
+    ],
+    "FIPOWG": [
+        "REGIONS"
+    ],
+    "ROCKNUM": [
+        "REGIONS",
+        "SCHEDULE"
+    ],
+    "PMANUM": [
+        "REGIONS"
+    ],
+    "ENDNUM": [
+        "REGIONS"
+    ],
+    "FLUXNUM": [
+        "GRID"
+    ],
+    "VISCNUM": [
+        "REGIONS"
+    ],
+    "EOSNUM": [
+        "REGIONS",
+        "SCHEDULE"
+    ],
+    "GMNUM": [
+        "REGIONS"
+    ],
+    "GMEXTNUM": [
+        "REGIONS"
+    ],
+    "OPERNUM": [
+        "GRID",
+        "REGIONS"
+    ],
+    "MULTNUM": [
+        "GRID"
+    ],
+    "KRNUM": [
+        "GRID"
+    ],
+    "KRNUMMF": [
+        "GRID"
+    ],
+    "IMBNUMMF": [
+        "GRID"
+    ],
+    "WH2NUM": [
+        "REGIONS"
+    ],
+    "WH3NUM": [
+        "REGIONS"
+    ],
+    "PLMIXNUM": [
+        "REGIONS"
+    ],
+    "ZONES": [
+        "REGIONS"
+    ],
+    "TRACKREG": [
+        "REGIONS"
+    ],
+    "ALPHANUM": [
+        "REGIONS"
+    ],
+    "ALPHANUD": [
+        "REGIONS"
+    ],
+    "ALPHANUI": [
+        "REGIONS"
+    ],
+    "ALIAS": [
+        "REGIONS"
+    ],
+    "PROPS": [
+        "PROPS"
+    ],
+    "PVDO": [
+        "PROPS"
+    ],
+    "PVCDO": [
+        "PROPS"
+    ],
+    "PVTO": [
+        "PROPS"
+    ],
+    "PVCO": [
+        "PROPS"
+    ],
+    "PVDG": [
+        "PROPS"
+    ],
+    "PVTG": [
+        "PROPS"
+    ],
+    "PVZG": [
+        "PROPS"
+    ],
+    "PVTW": [
+        "PROPS"
+    ],
+    "PVDS": [
+        "PROPS"
+    ],
+    "PMAX": [
+        "PROPS"
+    ],
+    "OVPG": [
+        "PROPS"
+    ],
+    "STANDO": [
+        "PROPS"
+    ],
+    "STANDG": [
+        "PROPS"
+    ],
+    "RSCONST": [
+        "PROPS"
+    ],
+    "RSCONSTT": [
+        "PROPS"
+    ],
+    "RVCONST": [
+        "PROPS"
+    ],
+    "RVCONSTT": [
+        "PROPS"
+    ],
+    "ALPHA": [
+        "PROPS"
+    ],
+    "ALPHAD": [
+        "PROPS"
+    ],
+    "ALPHAI": [
+        "PROPS"
+    ],
+    "VDFLOW": [
+        "PROPS"
+    ],
+    "VDFLOWR": [
+        "PROPS"
+    ],
+    "ROCK": [
+        "PROPS"
+    ],
+    "CROC": [
+        "PROPS"
+    ],
+    "REFE": [
+        "PROPS"
+    ],
+    "RKTRMDIR": [
+        "PROPS"
+    ],
+    "ROCKTSIG": [
+        "PROPS"
+    ],
+    "ROCKPAMA": [
+        "PROPS"
+    ],
+    "ROCKTAB": [
+        "PROPS"
+    ],
+    "ROCKTABH": [
+        "PROPS"
+    ],
+    "ROCKTABE": [
+        "PROPS"
+    ],
+    "ROCKTABD": [
+        "PROPS"
+    ],
+    "ROCKTABU": [
+        "PROPS"
+    ],
+    "ROCKTABP": [
+        "PROPS"
+    ],
+    "ROCKTRMX": [
+        "PROPS"
+    ],
+    "ROCKTRMY": [
+        "PROPS"
+    ],
+    "ROCKTRMZ": [
+        "PROPS"
+    ],
+    "PERMTAB": [
+        "PROPS"
+    ],
+    "PERMTABLOG": [
+        "PROPS"
+    ],
+    "PERMSHALE": [
+        "PROPS"
+    ],
+    "HMMROCKT": [
+        "PROPS"
+    ],
+    "HMRREF": [
+        "PROPS"
+    ],
+    "PERMSTAB": [
+        "PROPS"
+    ],
+    "TBOIL": [
+        "PROPS"
+    ],
+    "TRROCK": [
+        "PROPS"
+    ],
+    "ROCKAXES": [
+        "PROPS"
+    ],
+    "ROCKSTRE": [
+        "PROPS"
+    ],
+    "COHESION": [
+        "PROPS"
+    ],
+    "THETA": [
+        "PROPS"
+    ],
+    "JRC": [
+        "PROPS"
+    ],
+    "JCS": [
+        "PROPS"
+    ],
+    "ROCKFAILREG": [
+        "PROPS"
+    ],
+    "ROCKOPTS": [
+        "PROPS"
+    ],
+    "OVERBURD": [
+        "PROPS"
+    ],
+    "DENSITY": [
+        "PROPS"
+    ],
+    "GRAVITY": [
+        "PROPS"
+    ],
+    "APIGROUP": [
+        "PROPS"
+    ],
+    "PVTOPTS": [
+        "PROPS"
+    ],
+    "DIFFC": [
+        "PROPS"
+    ],
+    "SWOF": [
+        "PROPS"
+    ],
+    "SGOF": [
+        "PROPS"
+    ],
+    "COREYWO": [
+        "PROPS"
+    ],
+    "COREYGO": [
+        "PROPS"
+    ],
+    "COREYWG": [
+        "PROPS"
+    ],
+    "COREYWOMOD": [
+        "PROPS"
+    ],
+    "COREYGOMOD": [
+        "PROPS"
+    ],
+    "LETWO": [
+        "PROPS"
+    ],
+    "LETGO": [
+        "PROPS"
+    ],
+    "LETWG": [
+        "PROPS"
+    ],
+    "CORNW": [
+        "PROPS"
+    ],
+    "CORNOW": [
+        "PROPS"
+    ],
+    "CORNOG": [
+        "PROPS"
+    ],
+    "CORNG": [
+        "PROPS"
+    ],
+    "CORINW": [
+        "PROPS"
+    ],
+    "CORINOW": [
+        "PROPS"
+    ],
+    "CORINOG": [
+        "PROPS"
+    ],
+    "CORING": [
+        "PROPS"
+    ],
+    "COREW": [
+        "PROPS"
+    ],
+    "COREOW": [
+        "PROPS"
+    ],
+    "COREOG": [
+        "PROPS"
+    ],
+    "COREG": [
+        "PROPS"
+    ],
+    "CORIEW": [
+        "PROPS"
+    ],
+    "CORIEOW": [
+        "PROPS"
+    ],
+    "CORIEOG": [
+        "PROPS"
+    ],
+    "CORIEG": [
+        "PROPS"
+    ],
+    "CORTW": [
+        "PROPS"
+    ],
+    "CORTOW": [
+        "PROPS"
+    ],
+    "CORTOG": [
+        "PROPS"
+    ],
+    "CORTG": [
+        "PROPS"
+    ],
+    "CORITW": [
+        "PROPS"
+    ],
+    "CORITOW": [
+        "PROPS"
+    ],
+    "CORITOG": [
+        "PROPS"
+    ],
+    "CORITG": [
+        "PROPS"
+    ],
+    "SLGOF": [
+        "PROPS"
+    ],
+    "SOF2": [
+        "PROPS"
+    ],
+    "SWFN": [
+        "PROPS"
+    ],
+    "SGFN": [
+        "PROPS"
+    ],
+    "SSFN": [
+        "PROPS"
+    ],
+    "SOF3": [
+        "PROPS"
+    ],
+    "SWF3": [
+        "PROPS"
+    ],
+    "SGF3": [
+        "PROPS"
+    ],
+    "SGWFN": [
+        "PROPS"
+    ],
+    "GSF": [
+        "PROPS"
+    ],
+    "WSF": [
+        "PROPS"
+    ],
+    "SOMWAT": [
+        "PROPS"
+    ],
+    "SOMGAS": [
+        "PROPS"
+    ],
+    "TOLCRIT": [
+        "PROPS"
+    ],
+    "STONE1": [
+        "PROPS"
+    ],
+    "STONE1_GAS": [
+        "PROPS"
+    ],
+    "STONE1_WAT": [
+        "PROPS"
+    ],
+    "STONE2": [
+        "PROPS"
+    ],
+    "STONE2_GAS": [
+        "PROPS"
+    ],
+    "STONE2_WAT": [
+        "PROPS"
+    ],
+    "STONE": [
+        "PROPS"
+    ],
+    "STONEPAR": [
+        "PROPS"
+    ],
+    "STONEPAR_GAS": [
+        "PROPS"
+    ],
+    "STONEPAR_WAT": [
+        "PROPS"
+    ],
+    "TZONE": [
+        "PROPS"
+    ],
+    "SCALECRS": [
+        "PROPS"
+    ],
+    "SWL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SWLPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWLPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGLPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGLPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SOWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISOWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SOGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISOGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGWCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SWGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWGCR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SWU": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWU": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SWUPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISWUPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGU": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGU": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SGUPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "ISGUPC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SCALELIM": [
+        "PROPS"
+    ],
+    "ENPTVD": [
+        "PROPS"
+    ],
+    "ENKRVD": [
+        "PROPS"
+    ],
+    "ENPCVD": [
+        "PROPS"
+    ],
+    "ENPTRC": [
+        "PROPS"
+    ],
+    "ENPKTRC": [
+        "PROPS"
+    ],
+    "ENPCTRC": [
+        "PROPS"
+    ],
+    "ENPTRCM": [
+        "PROPS"
+    ],
+    "ENPKTRCM": [
+        "PROPS"
+    ],
+    "ENPCTRCM": [
+        "PROPS"
+    ],
+    "LSWL": [
+        "PROPS"
+    ],
+    "LSWLPC": [
+        "PROPS"
+    ],
+    "LSWU": [
+        "PROPS"
+    ],
+    "LPCW": [
+        "PROPS"
+    ],
+    "LSOGCR": [
+        "PROPS"
+    ],
+    "LSOWCR": [
+        "PROPS"
+    ],
+    "LSWCR": [
+        "PROPS"
+    ],
+    "LKRW": [
+        "PROPS"
+    ],
+    "LKRWR": [
+        "PROPS"
+    ],
+    "LKRO": [
+        "PROPS"
+    ],
+    "LKRORW": [
+        "PROPS"
+    ],
+    "LKRORG": [
+        "PROPS"
+    ],
+    "KRO": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRO": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRORW": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRORW": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRORWM": [
+        "PROPS"
+    ],
+    "KRORG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRORG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRORGM": [
+        "PROPS"
+    ],
+    "KRW": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRW": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRWR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRWR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRWRM": [
+        "PROPS"
+    ],
+    "KRG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRGR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IKRGR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "KRGRM": [
+        "PROPS"
+    ],
+    "PCW": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PCG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "IPCW": [
+        "PROPS"
+    ],
+    "IPCG": [
+        "PROPS"
+    ],
+    "KROM": [
+        "PROPS"
+    ],
+    "KRWM": [
+        "PROPS"
+    ],
+    "KRGM": [
+        "PROPS"
+    ],
+    "PCWM": [
+        "PROPS"
+    ],
+    "PCGM": [
+        "PROPS"
+    ],
+    "HWSWL": [
+        "PROPS"
+    ],
+    "LWSWL": [
+        "PROPS"
+    ],
+    "HWSWLPC": [
+        "PROPS"
+    ],
+    "LWSWLPC": [
+        "PROPS"
+    ],
+    "HWSWCR": [
+        "PROPS"
+    ],
+    "LWSWCR": [
+        "PROPS"
+    ],
+    "HWSWU": [
+        "PROPS"
+    ],
+    "LWSWU": [
+        "PROPS"
+    ],
+    "HWSOWCR": [
+        "PROPS"
+    ],
+    "LWSOWCR": [
+        "PROPS"
+    ],
+    "HWSOGCR": [
+        "PROPS"
+    ],
+    "LWSOGCR": [
+        "PROPS"
+    ],
+    "HWKRW": [
+        "PROPS"
+    ],
+    "LWKRW": [
+        "PROPS"
+    ],
+    "HWKRWR": [
+        "PROPS"
+    ],
+    "LWKRWR": [
+        "PROPS"
+    ],
+    "HWKRO": [
+        "PROPS"
+    ],
+    "LWKRO": [
+        "PROPS"
+    ],
+    "HWKRORW": [
+        "PROPS"
+    ],
+    "LWKRORW": [
+        "PROPS"
+    ],
+    "HWKRORG": [
+        "PROPS"
+    ],
+    "LWKRORG": [
+        "PROPS"
+    ],
+    "HWPCW": [
+        "PROPS"
+    ],
+    "LWPCW": [
+        "PROPS"
+    ],
+    "SWATINIT": [
+        "PROPS"
+    ],
+    "PPCWMAX": [
+        "PROPS"
+    ],
+    "EHYSTR": [
+        "PROPS"
+    ],
+    "EHYSTRR": [
+        "PROPS"
+    ],
+    "BAKER1": [
+        "PROPS"
+    ],
+    "BAKER2": [
+        "PROPS"
+    ],
+    "DRAINAGE": [
+        "PROPS"
+    ],
+    "HYSTKRW": [
+        "PROPS"
+    ],
+    "HYSTKROW": [
+        "PROPS"
+    ],
+    "HYSTKRG": [
+        "PROPS"
+    ],
+    "HYSTKROG": [
+        "PROPS"
+    ],
+    "HYSTKRGW": [
+        "PROPS"
+    ],
+    "HYSTKRWG": [
+        "PROPS"
+    ],
+    "HYSTKRWR": [
+        "PROPS"
+    ],
+    "HYSTKROWR": [
+        "PROPS"
+    ],
+    "HYSTKRGR": [
+        "PROPS"
+    ],
+    "HYSTKROGR": [
+        "PROPS"
+    ],
+    "HYSTKRGWR": [
+        "PROPS"
+    ],
+    "HYSTKRWGR": [
+        "PROPS"
+    ],
+    "OILTRAP": [
+        "PROPS"
+    ],
+    "GASTRAP": [
+        "PROPS"
+    ],
+    "HYSTPCW": [
+        "PROPS"
+    ],
+    "HYSTPCG": [
+        "PROPS"
+    ],
+    "HYSTPCWR": [
+        "PROPS"
+    ],
+    "HYSTPCGR": [
+        "PROPS"
+    ],
+    "HYSTOPTS": [
+        "PROPS"
+    ],
+    "HYSTOPTSR": [
+        "PROPS"
+    ],
+    "MISCSTR": [
+        "PROPS"
+    ],
+    "MISCSTRP": [
+        "PROPS"
+    ],
+    "MISCSTRR": [
+        "PROPS"
+    ],
+    "MISCEXP": [
+        "PROPS"
+    ],
+    "FVST": [
+        "PROPS"
+    ],
+    "PARACHOR": [
+        "PROPS"
+    ],
+    "PMISC": [
+        "PROPS"
+    ],
+    "MSFN": [
+        "PROPS"
+    ],
+    "MISC": [
+        "PROPS"
+    ],
+    "SDENSITY": [
+        "PROPS"
+    ],
+    "SGCWMIS": [
+        "PROPS"
+    ],
+    "SORWMIS": [
+        "PROPS"
+    ],
+    "TLMIXPAR": [
+        "PROPS"
+    ],
+    "STOG": [
+        "PROPS"
+    ],
+    "STOW": [
+        "PROPS"
+    ],
+    "KRSMOOTH": [
+        "PROPS"
+    ],
+    "KRSMOOTHEPS": [
+        "PROPS"
+    ],
+    "LINEAR_ISOPERM": [
+        "PROPS"
+    ],
+    "LINEAR_ISOPERM_WAT": [
+        "PROPS"
+    ],
+    "LINEAR_ISOPERM_GAS": [
+        "PROPS"
+    ],
+    "SATGROUP": [
+        "RUNSPEC"
+    ],
+    "SATGROUPSIZE": [
+        "PROPS"
+    ],
+    "INTCOMP": [
+        "PROPS"
+    ],
+    "SATREGOPTS": [
+        "PROPS"
+    ],
+    "IFTTABLE": [
+        "PROPS"
+    ],
+    "IFTTABLET": [
+        "PROPS"
+    ],
+    "IFTTABLEC": [
+        "PROPS"
+    ],
+    "SATGROUPOPTS": [
+        "PROPS"
+    ],
+    "RPT_INTRP": [
+        "PROPS"
+    ],
+    "RPOPTS": [
+        "PROPS"
+    ],
+    "RPOPTSR": [
+        "PROPS"
+    ],
+    "FILLEPS": [
+        "PROPS"
+    ],
+    "SALTPROP": [
+        "PROPS"
+    ],
+    "SALTTRM": [
+        "PROPS"
+    ],
+    "SALTNODE": [
+        "PROPS"
+    ],
+    "ADSALNOD": [
+        "PROPS"
+    ],
+    "ESSNODE": [
+        "PROPS"
+    ],
+    "ESPNODE": [
+        "PROPS"
+    ],
+    "SALTEFF": [
+        "PROPS"
+    ],
+    "BDENSITY": [
+        "PROPS"
+    ],
+    "PVTWSALT": [
+        "PROPS"
+    ],
+    "LSALTFNC": [
+        "PROPS"
+    ],
+    "ADSORP": [
+        "PROPS"
+    ],
+    "ADSORMOD": [
+        "PROPS"
+    ],
+    "SURFESAL": [
+        "PROPS"
+    ],
+    "PLYESAL": [
+        "PROPS"
+    ],
+    "IONXSURF": [
+        "PROPS"
+    ],
+    "IONXROCK": [
+        "PROPS"
+    ],
+    "TRACER": [
+        "PROPS"
+    ],
+    "TRACERM": [
+        "PROPS"
+    ],
+    "TRACEROPTS": [
+        "RUNSPEC",
+        "PROPS"
+    ],
+    "TRMMULTC": [
+        "PROPS"
+    ],
+    "TRMMULTT": [
+        "PROPS"
+    ],
+    "TRMTEMP": [
+        "PROPS"
+    ],
+    "TRDCY": [
+        "PROPS"
+    ],
+    "TRADS": [
+        "PROPS"
+    ],
+    "TRDIF": [
+        "PROPS"
+    ],
+    "NPROPANTS": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PROPANTNAMES": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PROPANTTABLE": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PROPANTTBL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "FLOWFUNC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "NFLOWFTB": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "FLOWFNAMES": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "FLOWFTAB": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "FLOWFTBL": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SOCRS": [
+        "PROPS"
+    ],
+    "SURFADS": [
+        "PROPS"
+    ],
+    "SURFST": [
+        "PROPS"
+    ],
+    "SURFVISC": [
+        "PROPS"
+    ],
+    "SURFCAPD": [
+        "PROPS"
+    ],
+    "SURFROCK": [
+        "PROPS"
+    ],
+    "SURFADDW": [
+        "PROPS"
+    ],
+    "SURFDW": [
+        "PROPS"
+    ],
+    "SURFSTES": [
+        "PROPS"
+    ],
+    "SSWL": [
+        "PROPS"
+    ],
+    "SSWCR": [
+        "PROPS"
+    ],
+    "SSWU": [
+        "PROPS"
+    ],
+    "SSOWCR": [
+        "PROPS"
+    ],
+    "SKRW": [
+        "PROPS"
+    ],
+    "SKRWR": [
+        "PROPS"
+    ],
+    "SKRO": [
+        "PROPS"
+    ],
+    "SKRORW": [
+        "PROPS"
+    ],
+    "PLYVISC": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYADS": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYADSS": [
+        "PROPS"
+    ],
+    "PADSORP": [
+        "PROPS"
+    ],
+    "PREFCONC": [
+        "PROPS"
+    ],
+    "PVISC": [
+        "PROPS"
+    ],
+    "PMIXLIN": [
+        "PROPS"
+    ],
+    "PMIXNLIN": [
+        "PROPS"
+    ],
+    "PMIXTAB": [
+        "PROPS"
+    ],
+    "PMIXVTAB": [
+        "PROPS"
+    ],
+    "FRWIDTHCOR": [
+        "PROPS"
+    ],
+    "ADSPORREF": [
+        "PROPS"
+    ],
+    "PLYMAX": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLMIXPAR": [
+        "PROPS"
+    ],
+    "PLYROCK": [
+        "PROPS"
+    ],
+    "PLYROCKM": [
+        "SCHEDULE"
+    ],
+    "POLYRK": [
+        "PROPS"
+    ],
+    "RKCUT": [
+        "PROPS"
+    ],
+    "PPERM": [
+        "PROPS"
+    ],
+    "PPERMR": [
+        "PROPS"
+    ],
+    "SURFPERM": [
+        "PROPS"
+    ],
+    "SURFPERMR": [
+        "PROPS"
+    ],
+    "PLYKRRF": [
+        "PROPS"
+    ],
+    "PLYCAMAX": [
+        "PROPS"
+    ],
+    "PLYATEMP": [
+        "PROPS"
+    ],
+    "PLYTRRF": [
+        "PROPS"
+    ],
+    "PLYSHEAR": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYSHLOG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "SHRATE": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYVISCS": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYVISCT": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYVSCST": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "PLYELVSC": [
+        "PROPS"
+    ],
+    "PLYELVSCS": [
+        "PROPS"
+    ],
+    "PLYELVSV": [
+        "PROPS"
+    ],
+    "PLYVISCA": [
+        "PROPS"
+    ],
+    "PLYSHEARA": [
+        "PROPS"
+    ],
+    "PLYELVMAXA": [
+        "PROPS"
+    ],
+    "PLYELVSVA": [
+        "PROPS"
+    ],
+    "PLYDHFLF": [
+        "PROPS"
+    ],
+    "PLYSALT": [
+        "PROPS"
+    ],
+    "POLYOPTS": [
+        "PROPS"
+    ],
+    "TEMPNODE": [
+        "PROPS"
+    ],
+    "ALSURFST": [
+        "PROPS"
+    ],
+    "ALSURFAD": [
+        "PROPS"
+    ],
+    "ALPOLADS": [
+        "PROPS"
+    ],
+    "ALKADS": [
+        "PROPS"
+    ],
+    "ALKROCK": [
+        "PROPS"
+    ],
+    "STVP": [
+        "PROPS"
+    ],
+    "WAGHYSTR": [
+        "PROPS"
+    ],
+    "WAGHALT": [
+        "RUNSPEC"
+    ],
+    "DIFFCOAL": [
+        "PROPS"
+    ],
+    "LANGMUIR": [
+        "PROPS"
+    ],
+    "LANGMPL": [
+        "PROPS"
+    ],
+    "LANGMULT": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "MLANG": [
+        "PROPS",
+        "SCHEDULE"
+    ],
+    "LANGMEXT": [
+        "PROPS"
+    ],
+    "DIFFCBM": [
+        "PROPS"
+    ],
+    "RESORB": [
+        "PROPS"
+    ],
+    "ASPP1P": [
+        "PROPS"
+    ],
+    "ASPREWG": [
+        "PROPS"
+    ],
+    "ASPREWGR": [
+        "PROPS"
+    ],
+    "ASPP2P": [
+        "PROPS"
+    ],
+    "ASPPW2D": [
+        "PROPS"
+    ],
+    "ASPPW2DR": [
+        "PROPS"
+    ],
+    "ASPFLRT": [
+        "PROPS"
+    ],
+    "ASPFLRTR": [
+        "PROPS"
+    ],
+    "ASPLCRT": [
+        "PROPS"
+    ],
+    "ASPVISO": [
+        "PROPS"
+    ],
+    "ASPVISOR": [
+        "PROPS"
+    ],
+    "ASPDEPO": [
+        "PROPS"
+    ],
+    "ASPDEPOR": [
+        "PROPS"
+    ],
+    "CATYPE": [
+        "PROPS"
+    ],
+    "FOAMADS": [
+        "PROPS"
+    ],
+    "FOAMOPTS": [
+        "PROPS"
+    ],
+    "FOAMROCK": [
+        "PROPS"
+    ],
+    "FOAMDCYW": [
+        "PROPS"
+    ],
+    "FOAMDCYO": [
+        "PROPS"
+    ],
+    "FOAMMOB": [
+        "PROPS"
+    ],
+    "FOAMMOBP": [
+        "PROPS"
+    ],
+    "FOAMMOBS": [
+        "PROPS"
+    ],
+    "FOAMFRM": [
+        "PROPS"
+    ],
+    "FOAMFSC": [
+        "PROPS"
+    ],
+    "FOAMFSO": [
+        "PROPS"
+    ],
+    "FOAMFSW": [
+        "PROPS"
+    ],
+    "FOAMFCN": [
+        "PROPS"
+    ],
+    "FOAMFST": [
+        "PROPS"
+    ],
+    "SOR": [
+        "PROPS"
+    ],
+    "SOROPTS": [
+        "PROPS"
+    ],
+    "SOLIDMMC": [
+        "PROPS"
+    ],
+    "SOLIDMMS": [
+        "PROPS"
+    ],
+    "SOLIDADS": [
+        "PROPS"
+    ],
+    "SOLWTAB": [
+        "PROPS"
+    ],
+    "SOLIDRRF": [
+        "PROPS"
+    ],
+    "LCUNIT": [
+        "PROPS"
+    ],
+    "GMPROPTAB": [
+        "PROPS"
+    ],
+    "GMPLSTRX": [
+        "PROPS"
+    ],
+    "GMPLSTRY": [
+        "PROPS"
+    ],
+    "GMPLSTRZ": [
+        "PROPS"
+    ],
+    "GMPLSTRXY": [
+        "PROPS"
+    ],
+    "GMPLSTRXZ": [
+        "PROPS"
+    ],
+    "GMPLSTRYZ": [
+        "PROPS"
+    ],
+    "REACTION": [
+        "RUNSPEC"
+    ],
+    "REACTIONEQ": [
+        "RUNSPEC"
+    ],
+    "REACRATE": [
+        "PROPS"
+    ],
+    "REACRATER": [
+        "PROPS"
+    ],
+    "REACACT": [
+        "PROPS"
+    ],
+    "REACCORD": [
+        "PROPS"
+    ],
+    "REACLIMS": [
+        "PROPS"
+    ],
+    "REACCONC": [
+        "PROPS"
+    ],
+    "REACPORD": [
+        "PROPS"
+    ],
+    "STOREAC": [
+        "PROPS"
+    ],
+    "STOPROD": [
+        "PROPS"
+    ],
+    "STOREACEQ": [
+        "PROPS"
+    ],
+    "STOPRODEQ": [
+        "PROPS"
+    ],
+    "REACPHA": [
+        "PROPS"
+    ],
+    "REACSORD": [
+        "PROPS"
+    ],
+    "REACENTH": [
+        "PROPS"
+    ],
+    "EQLDREAC": [
+        "PROPS"
+    ],
+    "EQLDKVCR": [
+        "PROPS"
+    ],
+    "EQLDTAB": [
+        "PROPS"
+    ],
+    "LOGCHEMEC": [
+        "PROPS"
+    ],
+    "ACTIVM": [
+        "PROPS"
+    ],
+    "ACTIVMR": [
+        "PROPS"
+    ],
+    "ACTIVCOEF": [
+        "PROPS"
+    ],
+    "ACTIVCOEFR": [
+        "PROPS"
+    ],
+    "CHARGEW": [
+        "PROPS"
+    ],
+    "IONSIZEW": [
+        "PROPS"
+    ],
+    "REACTYPERT": [
+        "PROPS"
+    ],
+    "LOGCHEMECRT": [
+        "PROPS"
+    ],
+    "REACTSTRATEREF": [
+        "PROPS"
+    ],
+    "REACTSTRATEACT": [
+        "PROPS"
+    ],
+    "REACTSTACTPOW": [
+        "PROPS"
+    ],
+    "REACTSTPOW1": [
+        "PROPS"
+    ],
+    "REACTSTPOW2": [
+        "PROPS"
+    ],
+    "REACSURF": [
+        "PROPS"
+    ],
+    "REACSURFSPEC": [
+        "PROPS"
+    ],
+    "REACSURFMIN": [
+        "PROPS"
+    ],
+    "REACSATSUP": [
+        "PROPS"
+    ],
+    "REACTREF": [
+        "PROPS"
+    ],
+    "REACGAQUCUT": [
+        "PROPS"
+    ],
+    "COMPS": [
+        "RUNSPEC"
+    ],
+    "COMPW": [
+        "RUNSPEC"
+    ],
+    "CWTYPE": [
+        "PROPS"
+    ],
+    "CNAMES": [
+        "PROPS"
+    ],
+    "DETAILMF": [
+        "PROPS"
+    ],
+    "DETAILVD": [
+        "PROPS"
+    ],
+    "EOS": [
+        "RUNSPEC",
+        "PROPS"
+    ],
+    "EOSS": [
+        "RUNSPEC",
+        "PROPS"
+    ],
+    "LUMPDIMS": [
+        "RUNSPEC"
+    ],
+    "LUMPING": [
+        "PROPS"
+    ],
+    "RTEMP": [
+        "PROPS"
+    ],
+    "STCOND": [
+        "PROPS"
+    ],
+    "WATERTAB": [
+        "PROPS"
+    ],
+    "ZI": [
+        "PROPS"
+    ],
+    "COMPVD": [
+        "PROPS"
+    ],
+    "XMFVP": [
+        "PROPS"
+    ],
+    "YMFVP": [
+        "PROPS"
+    ],
+    "ZMFVD": [
+        "PROPS"
+    ],
+    "NEI": [
+        "PROPS"
+    ],
+    "KVTABLE": [
+        "PROPS"
+    ],
+    "CRIT": [
+        "PROPS"
+    ],
+    "TCRIT": [
+        "PROPS"
+    ],
+    "TCRITS": [
+        "PROPS"
+    ],
+    "PCRIT": [
+        "PROPS"
+    ],
+    "PCRITS": [
+        "PROPS"
+    ],
+    "VCRIT": [
+        "PROPS"
+    ],
+    "VCRITS": [
+        "PROPS"
+    ],
+    "VCRITVIS": [
+        "PROPS"
+    ],
+    "VISCOPTS": [
+        "PROPS"
+    ],
+    "VISCPT": [
+        "PROPS"
+    ],
+    "ZCRIT": [
+        "PROPS"
+    ],
+    "ZCRITS": [
+        "PROPS"
+    ],
+    "ZCRITVIS": [
+        "PROPS"
+    ],
+    "SG": [
+        "PROPS"
+    ],
+    "MW": [
+        "PROPS"
+    ],
+    "MWS": [
+        "PROPS"
+    ],
+    "MWW": [
+        "PROPS"
+    ],
+    "MWWS": [
+        "PROPS"
+    ],
+    "PREFW": [
+        "PROPS"
+    ],
+    "PREFWS": [
+        "PROPS"
+    ],
+    "PREFWH2O": [
+        "PROPS"
+    ],
+    "DREFW": [
+        "PROPS"
+    ],
+    "DREFWS": [
+        "PROPS"
+    ],
+    "DREFWH2O": [
+        "PROPS"
+    ],
+    "ACF": [
+        "PROPS"
+    ],
+    "ACFS": [
+        "PROPS"
+    ],
+    "BIC": [
+        "PROPS"
+    ],
+    "BICS": [
+        "PROPS"
+    ],
+    "OMEGAA": [
+        "PROPS"
+    ],
+    "OMEGAB": [
+        "PROPS"
+    ],
+    "OMEGAAS": [
+        "PROPS"
+    ],
+    "OMEGABS": [
+        "PROPS"
+    ],
+    "LBCCOEF": [
+        "PROPS"
+    ],
+    "LBCCOEFR": [
+        "PROPS"
+    ],
+    "VCOMPACT": [
+        "PROPS"
+    ],
+    "FACTLI": [
+        "PROPS"
+    ],
+    "LILIM": [
+        "PROPS"
+    ],
+    "PRCORR": [
+        "PROPS"
+    ],
+    "SSHIFT": [
+        "PROPS"
+    ],
+    "SSHIFTS": [
+        "PROPS"
+    ],
+    "VSHIF1": [
+        "PROPS"
+    ],
+    "TREFVS": [
+        "PROPS"
+    ],
+    "EPSCOMP": [
+        "PROPS"
+    ],
+    "ENKRVC": [
+        "PROPS"
+    ],
+    "ENPCVC": [
+        "PROPS"
+    ],
+    "ENPTVC": [
+        "PROPS"
+    ],
+    "DIFFCGAS": [
+        "PROPS"
+    ],
+    "DIFFCOIL": [
+        "PROPS"
+    ],
+    "DIFFCWAT": [
+        "PROPS"
+    ],
+    "DIFFCGO": [
+        "PROPS"
+    ],
+    "DIFFCOG": [
+        "PROPS"
+    ],
+    "DIFFCWG": [
+        "PROPS"
+    ],
+    "DIFFCGW": [
+        "PROPS"
+    ],
+    "VDKRG": [
+        "PROPS"
+    ],
+    "VDKRGC": [
+        "PROPS"
+    ],
+    "VDKRO": [
+        "PROPS"
+    ],
+    "PEDERSEN": [
+        "PROPS"
+    ],
+    "PEDTUNE": [
+        "PROPS"
+    ],
+    "PEDTUNER": [
+        "PROPS"
+    ],
+    "HZYT": [
+        "PROPS"
+    ],
+    "MIXVC": [
+        "PROPS"
+    ],
+    "NCOMPS": [
+        "PROPS"
+    ],
+    "DNGL": [
+        "PROPS"
+    ],
+    "AQUDEN": [
+        "PROPS"
+    ],
+    "SALINITY": [
+        "PROPS"
+    ],
+    "SOLUBILI": [
+        "PROPS"
+    ],
+    "SOLUBILS": [
+        "PROPS"
+    ],
+    "SOLUBILT": [
+        "PROPS"
+    ],
+    "SOLUHENRY": [
+        "PROPS"
+    ],
+    "SALTEFHENRY": [
+        "PROPS"
+    ],
+    "HENRYCORR": [
+        "PROPS"
+    ],
+    "SOLUAQA": [
+        "PROPS"
+    ],
+    "DENAQA": [
+        "PROPS"
+    ],
+    "VISCAQA": [
+        "PROPS"
+    ],
+    "AQCOEF": [
+        "PROPS"
+    ],
+    "BICAQ1": [
+        "PROPS"
+    ],
+    "BICAQ2": [
+        "PROPS"
+    ],
+    "BICAQ3": [
+        "PROPS"
+    ],
+    "SHEARTHIN": [
+        "PROPS"
+    ],
+    "SHEARTHICK": [
+        "PROPS"
+    ],
+    "SHEARTHCKT": [
+        "PROPS"
+    ],
+    "SHEARTAB": [
+        "PROPS"
+    ],
+    "CO2AQUFACT": [
+        "PROPS"
+    ],
+    "CO2SOLIDFACT": [
+        "PROPS"
+    ],
+    "ACTCO2S": [
+        "PROPS"
+    ],
+    "THERMAL": [
+        "RUNSPEC"
+    ],
+    "CGDTYPE": [
+        "PROPS"
+    ],
+    "CGVTYPE": [
+        "PROPS"
+    ],
+    "CODTYPE": [
+        "PROPS"
+    ],
+    "COVTYPE": [
+        "PROPS"
+    ],
+    "CVTYPE": [
+        "PROPS"
+    ],
+    "CVTYPES": [
+        "PROPS"
+    ],
+    "CCTYPE": [
+        "PROPS"
+    ],
+    "CCTYPES": [
+        "PROPS"
+    ],
+    "WATDENT": [
+        "PROPS"
+    ],
+    "THANALB": [
+        "PROPS"
+    ],
+    "TCRITW": [
+        "PROPS"
+    ],
+    "TCRITWS": [
+        "PROPS"
+    ],
+    "PCRITW": [
+        "PROPS"
+    ],
+    "PCRITWS": [
+        "PROPS"
+    ],
+    "KVCR": [
+        "PROPS"
+    ],
+    "KVCRS": [
+        "PROPS"
+    ],
+    "KVCRWAT": [
+        "PROPS"
+    ],
+    "KVTEMP": [
+        "PROPS"
+    ],
+    "KVTABTn": [
+        "PROPS"
+    ],
+    "KVTABLIM": [
+        "PROPS"
+    ],
+    "KVWI": [
+        "PROPS"
+    ],
+    "KWTEMP": [
+        "PROPS"
+    ],
+    "KWTABTn": [
+        "PROPS"
+    ],
+    "HEATCR": [
+        "GRID"
+    ],
+    "HEATCRT": [
+        "GRID"
+    ],
+    "HEATTCR": [
+        "PROPS"
+    ],
+    "HEATVAP": [
+        "PROPS"
+    ],
+    "HEATVAPE": [
+        "PROPS"
+    ],
+    "WATHMODEL": [
+        "PROPS"
+    ],
+    "THCONR": [
+        "GRID"
+    ],
+    "THCONSF": [
+        "GRID"
+    ],
+    "ROCKT": [
+        "PROPS"
+    ],
+    "THCONANTAB": [
+        "GRID"
+    ],
+    "THCONT": [
+        "GRID"
+    ],
+    "THCONMIX": [
+        "SCHEDULE"
+    ],
+    "STHERMX1": [
+        "PROPS"
+    ],
+    "STHERMX2": [
+        "PROPS"
+    ],
+    "SDREF": [
+        "PROPS"
+    ],
+    "SPREF": [
+        "PROPS"
+    ],
+    "SCREF": [
+        "PROPS"
+    ],
+    "STREF": [
+        "PROPS"
+    ],
+    "SDREFW": [
+        "PROPS"
+    ],
+    "SCREFW": [
+        "PROPS"
+    ],
+    "STHERMXW1": [
+        "PROPS"
+    ],
+    "STHERMXW2": [
+        "PROPS"
+    ],
+    "SPECHSW": [
+        "PROPS"
+    ],
+    "SPECHTW": [
+        "PROPS"
+    ],
+    "STREFW": [
+        "PROPS"
+    ],
+    "SPREFW": [
+        "PROPS"
+    ],
+    "THERMEX1": [
+        "PROPS"
+    ],
+    "THERMEX2": [
+        "PROPS"
+    ],
+    "THERMEX3": [
+        "PROPS"
+    ],
+    "PREF": [
+        "PROPS"
+    ],
+    "PREFT": [
+        "PROPS"
+    ],
+    "PREFS": [
+        "PROPS"
+    ],
+    "TREF": [
+        "PROPS"
+    ],
+    "TREFT": [
+        "PROPS"
+    ],
+    "TREFS": [
+        "PROPS"
+    ],
+    "TREFW": [
+        "PROPS"
+    ],
+    "DREF": [
+        "PROPS"
+    ],
+    "DREFT": [
+        "PROPS"
+    ],
+    "DREFS": [
+        "PROPS"
+    ],
+    "VREFW": [
+        "PROPS"
+    ],
+    "VREFWH2O": [
+        "PROPS"
+    ],
+    "CREF": [
+        "PROPS"
+    ],
+    "CREFW": [
+        "PROPS"
+    ],
+    "CREFWS": [
+        "PROPS"
+    ],
+    "CREFWH2O": [
+        "PROPS"
+    ],
+    "CREFT1W": [
+        "PROPS"
+    ],
+    "CREFT2W": [
+        "PROPS"
+    ],
+    "CREFPTW": [
+        "PROPS"
+    ],
+    "WI": [
+        "PROPS",
+        "SOLUTION"
+    ],
+    "WMFVD": [
+        "PROPS",
+        "SOLUTION"
+    ],
+    "WNAMES": [
+        "PROPS"
+    ],
+    "ZFACTOR": [
+        "PROPS"
+    ],
+    "ZFACT1": [
+        "PROPS"
+    ],
+    "VISCREF": [
+        "PROPS"
+    ],
+    "WATVISCT": [
+        "PROPS"
+    ],
+    "OILVISCT": [
+        "PROPS"
+    ],
+    "OILVISCC": [
+        "PROPS"
+    ],
+    "OILVINDX": [
+        "PROPS"
+    ],
+    "OILVINDT": [
+        "PROPS",
+        "SUMMARY"
+    ],
+    "WATVINDX": [
+        "PROPS"
+    ],
+    "GASVISCT": [
+        "PROPS"
+    ],
+    "GASVISCF": [
+        "PROPS"
+    ],
+    "WATVISCF": [
+        "PROPS"
+    ],
+    "STEVISCF": [
+        "PROPS"
+    ],
+    "SPECHA": [
+        "PROPS"
+    ],
+    "SPECHB": [
+        "PROPS"
+    ],
+    "SPECHC": [
+        "PROPS"
+    ],
+    "SPECHD": [
+        "PROPS"
+    ],
+    "SPECHG": [
+        "PROPS"
+    ],
+    "SPECHH": [
+        "PROPS"
+    ],
+    "SPECHI": [
+        "PROPS"
+    ],
+    "SPECHJ": [
+        "PROPS"
+    ],
+    "SPECHK": [
+        "PROPS"
+    ],
+    "SPECHW1": [
+        "PROPS"
+    ],
+    "SPECHW2": [
+        "PROPS"
+    ],
+    "HEATVAPS": [
+        "PROPS"
+    ],
+    "SPECHS": [
+        "PROPS"
+    ],
+    "SPECHT": [
+        "PROPS"
+    ],
+    "TEMPVD": [
+        "PROPS"
+    ],
+    "ENPTVT": [
+        "PROPS"
+    ],
+    "ENKRVT": [
+        "PROPS"
+    ],
+    "ENPCVT": [
+        "PROPS"
+    ],
+    "ROCKV": [
+        "EDIT"
+    ],
+    "THSVC": [
+        "PROPS"
+    ],
+    "THWVC": [
+        "PROPS"
+    ],
+    "SPECROCK": [
+        "PROPS"
+    ],
+    "SPECHEAT": [
+        "PROPS"
+    ],
+    "CALVAL": [
+        "PROPS"
+    ],
+    "CALVALR": [
+        "PROPS"
+    ],
+    "THERMALOPTS": [
+        "PROPS"
+    ],
+    "TRANGE": [
+        "PROPS"
+    ],
+    "VSALTWR": [
+        "PROPS"
+    ],
+    "SOLUTION": [
+        "SOLUTION"
+    ],
+    "AMF": [
+        "SOLUTION"
+    ],
+    "AMFVD": [
+        "PROPS",
+        "SOLUTION"
+    ],
+    "CDEPTH": [
+        "SOLUTION"
+    ],
+    "EQUIL": [
+        "SOLUTION"
+    ],
+    "RESTART": [
+        "SOLUTION"
+    ],
+    "RESTARTDATE": [
+        "SOLUTION"
+    ],
+    "RPTRST": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "OUTSOL": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RSVD": [
+        "SOLUTION"
+    ],
+    "PBVD": [
+        "SOLUTION"
+    ],
+    "RVVD": [
+        "SOLUTION"
+    ],
+    "PDVD": [
+        "SOLUTION"
+    ],
+    "THPRES": [
+        "SOLUTION"
+    ],
+    "PRESSURE": [
+        "SOLUTION"
+    ],
+    "PRVD": [
+        "SOLUTION"
+    ],
+    "DISPLINIT": [
+        "SOLUTION"
+    ],
+    "STRESSINIT": [
+        "SOLUTION"
+    ],
+    "GMTRABC": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_X_PLUS": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_Y_PLUS": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_Z_PLUS": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_X_MINUS": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_Y_MINUS": [
+        "SOLUTION"
+    ],
+    "GMPSTBCD_Z_MINUS": [
+        "SOLUTION"
+    ],
+    "FRACTURE_ARITHMETIC_INIT": [
+        "PROPS",
+        "REGIONS",
+        "SOLUTION"
+    ],
+    "SOIL": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "SGAS": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "SWAT": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "SSOL": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "SSOLID": [
+        "SOLUTION"
+    ],
+    "APIVD": [
+        "SOLUTION"
+    ],
+    "OILAPI": [
+        "SOLUTION"
+    ],
+    "SMF": [
+        "SOLUTION"
+    ],
+    "XMF": [
+        "SOLUTION"
+    ],
+    "YMF": [
+        "SOLUTION"
+    ],
+    "ZMF": [
+        "SOLUTION"
+    ],
+    "FIELDSEP": [
+        "SOLUTION"
+    ],
+    "FIPSEP": [
+        "SOLUTION"
+    ],
+    "GPTABLE": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "GPTABLEN": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "GPTABLE3": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RECOVERY": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "DENSTRMIX": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "SEPDEN": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "TEMPI": [
+        "SOLUTION"
+    ],
+    "RTEMPA": [
+        "SOLUTION"
+    ],
+    "RTEMPVD": [
+        "SOLUTION"
+    ],
+    "WTEMPDEF": [
+        "SOLUTION"
+    ],
+    "PBUB": [
+        "SOLUTION"
+    ],
+    "RS": [
+        "SOLUTION"
+    ],
+    "RV": [
+        "SOLUTION"
+    ],
+    "PDEW": [
+        "SOLUTION"
+    ],
+    "DATUM": [
+        "SOLUTION"
+    ],
+    "DATUMR": [
+        "SOLUTION"
+    ],
+    "DATUMRX": [
+        "SOLUTION"
+    ],
+    "TBLK": [
+        "SOLUTION"
+    ],
+    "TNUM": [
+        "REGIONS"
+    ],
+    "TVDP": [
+        "SOLUTION"
+    ],
+    "ROCKSALT": [
+        "SOLUTION"
+    ],
+    "SALT": [
+        "SOLUTION"
+    ],
+    "SALTVD": [
+        "SOLUTION"
+    ],
+    "SRSALT": [
+        "SOLUTION"
+    ],
+    "CALCSECCOMP": [
+        "SOLUTION"
+    ],
+    "SURF": [
+        "SOLUTION"
+    ],
+    "SPOLY": [
+        "SOLUTION"
+    ],
+    "SPOLYVD": [
+        "SOLUTION"
+    ],
+    "GASCONC": [
+        "SOLUTION"
+    ],
+    "GASSATC": [
+        "SOLUTION"
+    ],
+    "GASCCMP": [
+        "SOLUTION"
+    ],
+    "GASADCO": [
+        "SOLUTION"
+    ],
+    "GASADEC": [
+        "SOLUTION"
+    ],
+    "RPTMAPS": [
+        "SOLUTION"
+    ],
+    "RSW": [
+        "SOLUTION"
+    ],
+    "RSWVD": [
+        "PROPS",
+        "SOLUTION"
+    ],
+    "SFOAM": [
+        "SOLUTION"
+    ],
+    "SOILR": [
+        "SOLUTION"
+    ],
+    "ROMF": [
+        "SOLUTION"
+    ],
+    "WMF": [
+        "SOLUTION"
+    ],
+    "RPTRSTD": [
+        "SOLUTION"
+    ],
+    "RPTRSTT": [
+        "SOLUTION"
+    ],
+    "RPTRSTL": [
+        "SOLUTION"
+    ],
+    "RPTMAPD": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RPTGRAPHD": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RPTMAPT": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RPTGRAPHT": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RPTMAPL": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "RPTGRAPHL": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQUDIMS": [
+        "RUNSPEC"
+    ],
+    "AQUFLUX": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQUCHWAT": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQUFET": [
+        "SOLUTION"
+    ],
+    "AQUFETC": [
+        "SOLUTION"
+    ],
+    "AQUOPTS": [
+        "PROPS",
+        "SOLUTION"
+    ],
+    "AQUFETP": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQSTREAW": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQSTREAM": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQANTRC": [
+        "SOLUTION"
+    ],
+    "AQUCT": [
+        "GRID",
+        "PROPS",
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "AQUTAB": [
+        "PROPS"
+    ],
+    "AQUANCON": [
+        "GRID",
+        "SOLUTION"
+    ],
+    "AQANCONL": [
+        "SOLUTION"
+    ],
+    "AQUNUM": [
+        "GRID"
+    ],
+    "AQUCON": [
+        "GRID",
+        "SOLUTION"
+    ],
+    "AQUGP": [
+        "SOLUTION"
+    ],
+    "HMMLCTAQ": [
+        "SOLUTION"
+    ],
+    "HMMLFTAQ": [
+        "SOLUTION"
+    ],
+    "SUMMARY": [
+        "SUMMARY"
+    ],
+    "RPTONLY": [
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "RPTONLYO": [
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SEPARATE": [
+        "SUMMARY"
+    ],
+    "RUNSUM": [
+        "SUMMARY"
+    ],
+    "EXCEL": [
+        "SUMMARY"
+    ],
+    "OFM": [
+        "SUMMARY"
+    ],
+    "SCHEDULE": [
+        "SCHEDULE"
+    ],
+    "WELSPECS": [
+        "SCHEDULE"
+    ],
+    "WELSPECL": [
+        "SCHEDULE"
+    ],
+    "WELLSPEC": [
+        "SCHEDULE"
+    ],
+    "COMPDAT": [
+        "SCHEDULE"
+    ],
+    "COMPDATL": [
+        "SCHEDULE"
+    ],
+    "COMPDATM": [
+        "SCHEDULE"
+    ],
+    "WELLTRACK": [
+        "GRID",
+        "SCHEDULE"
+    ],
+    "COMPDATMD": [
+        "SCHEDULE"
+    ],
+    "WCMPLDATA": [
+        "SCHEDULE"
+    ],
+    "STREAMLINE_PARAMS": [
+        "SCHEDULE"
+    ],
+    "WELSOMIN": [
+        "SCHEDULE"
+    ],
+    "WELSEGS": [
+        "SCHEDULE"
+    ],
+    "WSEGINIT": [
+        "SCHEDULE"
+    ],
+    "WSEGLABY": [
+        "SCHEDULE"
+    ],
+    "WSEGLINK": [
+        "SCHEDULE"
+    ],
+    "WSEGTABL": [
+        "SCHEDULE"
+    ],
+    "WSEGVALV": [
+        "SCHEDULE"
+    ],
+    "WSEGAICD": [
+        "SCHEDULE"
+    ],
+    "WSEGICDPARAM": [
+        "SCHEDULE"
+    ],
+    "WSEGSICD": [
+        "SCHEDULE"
+    ],
+    "WSEGEXSS": [
+        "SCHEDULE"
+    ],
+    "WSEGFLIM": [
+        "SCHEDULE"
+    ],
+    "WSEGFMOD": [
+        "SCHEDULE"
+    ],
+    "WSEGDFPA": [
+        "SCHEDULE"
+    ],
+    "WSEGSEP": [
+        "SCHEDULE"
+    ],
+    "WSEGPULL": [
+        "SCHEDULE"
+    ],
+    "WFRICTN": [
+        "SCHEDULE"
+    ],
+    "WFRICTNL": [
+        "SCHEDULE"
+    ],
+    "WFRICSEG": [
+        "SCHEDULE"
+    ],
+    "WFRICSGL": [
+        "SCHEDULE"
+    ],
+    "COMPSEGS": [
+        "SCHEDULE"
+    ],
+    "COMPSEGL": [
+        "SCHEDULE"
+    ],
+    "COMPLUMP": [
+        "SCHEDULE"
+    ],
+    "COMPLMPL": [
+        "SCHEDULE"
+    ],
+    "COMPORD": [
+        "SCHEDULE"
+    ],
+    "COMPINJK": [
+        "SCHEDULE"
+    ],
+    "WFIPINJ": [
+        "SCHEDULE"
+    ],
+    "COMPKRI": [
+        "SCHEDULE"
+    ],
+    "WFIPKRI": [
+        "SCHEDULE"
+    ],
+    "COMPKRIL": [
+        "SCHEDULE"
+    ],
+    "PERMMULTX": [
+        "SCHEDULE"
+    ],
+    "PERMMULTY": [
+        "SCHEDULE"
+    ],
+    "PERMMULTZ": [
+        "SCHEDULE"
+    ],
+    "PERMMULTXY": [
+        "SCHEDULE"
+    ],
+    "PERMMULTXZ": [
+        "SCHEDULE"
+    ],
+    "PERMMULTYZ": [
+        "SCHEDULE"
+    ],
+    "PERMMULTXYZ": [
+        "SCHEDULE"
+    ],
+    "WLIST": [
+        "SCHEDULE"
+    ],
+    "WLISTDYN": [
+        "SCHEDULE"
+    ],
+    "WPIMULT": [
+        "SCHEDULE"
+    ],
+    "WPIMULTL": [
+        "SCHEDULE"
+    ],
+    "WPITAB": [
+        "SCHEDULE"
+    ],
+    "PIMULTAB": [
+        "SCHEDULE"
+    ],
+    "COMPRP": [
+        "SCHEDULE"
+    ],
+    "WFIPRP": [
+        "SCHEDULE"
+    ],
+    "COMPIMB": [
+        "SCHEDULE"
+    ],
+    "WFIPIMB": [
+        "SCHEDULE"
+    ],
+    "FBHPDEF": [
+        "SCHEDULE"
+    ],
+    "WINJMULT": [
+        "SCHEDULE"
+    ],
+    "WCONPROD": [
+        "SCHEDULE"
+    ],
+    "WCONHIST": [
+        "SCHEDULE"
+    ],
+    "WCONINJE": [
+        "SCHEDULE"
+    ],
+    "WCONINJ": [
+        "SCHEDULE"
+    ],
+    "WCONINJP": [
+        "SCHEDULE"
+    ],
+    "WCONINJH": [
+        "SCHEDULE"
+    ],
+    "WELLINJE": [
+        "SCHEDULE"
+    ],
+    "LINCOM": [
+        "SCHEDULE"
+    ],
+    "GRUPINJE": [
+        "SCHEDULE"
+    ],
+    "WCYCLE": [
+        "SCHEDULE"
+    ],
+    "WELLWAG": [
+        "SCHEDULE"
+    ],
+    "WWAG": [
+        "SCHEDULE"
+    ],
+    "GCYCDIMS": [
+        "SCHEDULE"
+    ],
+    "GCYCSTREAM": [
+        "SCHEDULE"
+    ],
+    "GCYCPARAM": [
+        "SCHEDULE"
+    ],
+    "GCYCLERUN": [
+        "SCHEDULE"
+    ],
+    "GCYCSTREAMOD": [
+        "SCHEDULE"
+    ],
+    "GCYCPARAMOD": [
+        "SCHEDULE"
+    ],
+    "WHISTCTL": [
+        "SCHEDULE"
+    ],
+    "WCUTBACK": [
+        "SCHEDULE"
+    ],
+    "WCUTBACX": [
+        "SCHEDULE"
+    ],
+    "GCUTBACK": [
+        "SCHEDULE"
+    ],
+    "WBHGLR": [
+        "SCHEDULE"
+    ],
+    "WTMULT": [
+        "SCHEDULE"
+    ],
+    "WLMULT": [
+        "SCHEDULE"
+    ],
+    "WTADD": [
+        "SCHEDULE"
+    ],
+    "GTMULT": [
+        "SCHEDULE"
+    ],
+    "GTADD": [
+        "SCHEDULE"
+    ],
+    "WELTARG": [
+        "SCHEDULE"
+    ],
+    "WELLTARG": [
+        "SCHEDULE"
+    ],
+    "WELCNTL": [
+        "SCHEDULE"
+    ],
+    "GRUPTARG": [
+        "SCHEDULE"
+    ],
+    "WELPI": [
+        "SCHEDULE"
+    ],
+    "VFPINJ": [
+        "SCHEDULE"
+    ],
+    "VFPPROD": [
+        "SCHEDULE"
+    ],
+    "VFPCHK": [
+        "SCHEDULE"
+    ],
+    "VFPCHECK": [
+        "SCHEDULE"
+    ],
+    "VFPTABL": [
+        "SCHEDULE"
+    ],
+    "WVFPEXP": [
+        "SCHEDULE"
+    ],
+    "VFPCORR": [
+        "SCHEDULE"
+    ],
+    "GLRTAB": [
+        "SCHEDULE"
+    ],
+    "WGASLIFT": [
+        "SCHEDULE"
+    ],
+    "WELLTCB": [
+        "SCHEDULE"
+    ],
+    "WELLTCBT": [
+        "SCHEDULE"
+    ],
+    "WECON": [
+        "SCHEDULE"
+    ],
+    "WECONX": [
+        "SCHEDULE"
+    ],
+    "GECONX": [
+        "SCHEDULE"
+    ],
+    "WECONCMF": [
+        "SCHEDULE"
+    ],
+    "WPLUG": [
+        "SCHEDULE"
+    ],
+    "WGORPEN": [
+        "SCHEDULE"
+    ],
+    "WELLLIM": [
+        "SCHEDULE"
+    ],
+    "CECON": [
+        "SCHEDULE"
+    ],
+    "WECONINJ": [
+        "SCHEDULE"
+    ],
+    "WECONINJX": [
+        "SCHEDULE"
+    ],
+    "WEFAC": [
+        "SCHEDULE"
+    ],
+    "GEFAC": [
+        "SCHEDULE"
+    ],
+    "WORKTHP": [
+        "SCHEDULE"
+    ],
+    "GCONPROD": [
+        "SCHEDULE"
+    ],
+    "GUIDERAT": [
+        "SCHEDULE"
+    ],
+    "WREGROUP": [
+        "SCHEDULE"
+    ],
+    "GCONPRI": [
+        "SCHEDULE"
+    ],
+    "GPMAINT": [
+        "SCHEDULE"
+    ],
+    "GPMAINT3": [
+        "SCHEDULE"
+    ],
+    "PRIORITY": [
+        "SCHEDULE"
+    ],
+    "WELPRI": [
+        "SCHEDULE"
+    ],
+    "WGRUPCON": [
+        "SCHEDULE"
+    ],
+    "GCONINJE": [
+        "SCHEDULE"
+    ],
+    "GCONSUMP": [
+        "SCHEDULE"
+    ],
+    "GSATPROD": [
+        "SCHEDULE"
+    ],
+    "GSATINJE": [
+        "SCHEDULE"
+    ],
+    "GSATCOMP": [
+        "SCHEDULE"
+    ],
+    "GRUPTREE": [
+        "SCHEDULE"
+    ],
+    "DGRDT": [
+        "SCHEDULE"
+    ],
+    "BRANPROP": [
+        "SCHEDULE"
+    ],
+    "NODEPROP": [
+        "SCHEDULE"
+    ],
+    "NETCHOKE": [
+        "SCHEDULE"
+    ],
+    "NETNODE": [
+        "SCHEDULE"
+    ],
+    "NCONSUMP": [
+        "SCHEDULE"
+    ],
+    "GNETDP": [
+        "SCHEDULE"
+    ],
+    "GNETINJE": [
+        "SCHEDULE"
+    ],
+    "NETCOMPA": [
+        "SCHEDULE"
+    ],
+    "COMPOFF": [
+        "SCHEDULE"
+    ],
+    "NWATREM": [
+        "SCHEDULE"
+    ],
+    "NGASREM": [
+        "SCHEDULE"
+    ],
+    "NOILREM": [
+        "SCHEDULE"
+    ],
+    "GNETPUMP": [
+        "SCHEDULE"
+    ],
+    "GRUPNET": [
+        "SCHEDULE"
+    ],
+    "DRSDT": [
+        "SCHEDULE"
+    ],
+    "DRSDTR": [
+        "SCHEDULE"
+    ],
+    "VAPPARS": [
+        "SOLUTION",
+        "SCHEDULE"
+    ],
+    "DRSDTVP": [
+        "SCHEDULE"
+    ],
+    "DRSDTVPE": [
+        "SCHEDULE"
+    ],
+    "DRVDT": [
+        "SCHEDULE"
+    ],
+    "DRVDTR": [
+        "SCHEDULE"
+    ],
+    "GECON": [
+        "SCHEDULE"
+    ],
+    "GRUPLIM": [
+        "SCHEDULE"
+    ],
+    "WELDRAW": [
+        "SCHEDULE"
+    ],
+    "WDPSHIFT": [
+        "SCHEDULE"
+    ],
+    "DATES": [
+        "SCHEDULE"
+    ],
+    "TSTEP": [
+        "SCHEDULE"
+    ],
+    "NEXTSTEP": [
+        "SCHEDULE"
+    ],
+    "NEXT": [
+        "SCHEDULE"
+    ],
+    "WELLSHUT": [
+        "SCHEDULE"
+    ],
+    "WELOPEN": [
+        "SCHEDULE"
+    ],
+    "WELOPENL": [
+        "SCHEDULE"
+    ],
+    "WELLOPEN": [
+        "SCHEDULE"
+    ],
+    "MATCORR": [
+        "SCHEDULE"
+    ],
+    "NETBALAN": [
+        "SCHEDULE"
+    ],
+    "WSEGITER": [
+        "SCHEDULE"
+    ],
+    "TUNING": [
+        "SCHEDULE"
+    ],
+    "TUNINGDP": [
+        "SCHEDULE"
+    ],
+    "TUNINGL": [
+        "SCHEDULE"
+    ],
+    "TUNINGS": [
+        "SCHEDULE"
+    ],
+    "TIGHTENP": [
+        "SCHEDULE"
+    ],
+    "TSCRIT": [
+        "SCHEDULE"
+    ],
+    "ZIPPY2": [
+        "SCHEDULE"
+    ],
+    "NSTACK": [
+        "SCHEDULE"
+    ],
+    "LGRLOCK": [
+        "SCHEDULE"
+    ],
+    "LGRFREE": [
+        "SCHEDULE"
+    ],
+    "CVCRIT": [
+        "SCHEDULE"
+    ],
+    "RUNCTRL": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "MULTSIG": [
+        "SCHEDULE"
+    ],
+    "MULTSIGV": [
+        "SCHEDULE"
+    ],
+    "FRACTURE_SPECS": [
+        "SCHEDULE"
+    ],
+    "FRACTURE_STAGE": [
+        "SCHEDULE"
+    ],
+    "FRACTURE_FLOW": [
+        "SCHEDULE"
+    ],
+    "FRACTURE_PIMULT": [
+        "SCHEDULE"
+    ],
+    "WFRAC": [
+        "SCHEDULE"
+    ],
+    "WFRACL": [
+        "SCHEDULE"
+    ],
+    "WFRACP": [
+        "SCHEDULE"
+    ],
+    "WFRACPL": [
+        "SCHEDULE"
+    ],
+    "COMPFRAC": [
+        "SCHEDULE"
+    ],
+    "COMPFRACL": [
+        "SCHEDULE"
+    ],
+    "WPIFUNC": [
+        "SCHEDULE"
+    ],
+    "WSKFUNC": [
+        "SCHEDULE"
+    ],
+    "WBHZONE": [
+        "SCHEDULE"
+    ],
+    "WGRSCALE": [
+        "SCHEDULE"
+    ],
+    "WLIMTOL": [
+        "SCHEDULE"
+    ],
+    "SEPVALS": [
+        "SCHEDULE"
+    ],
+    "GASFDELC": [
+        "SCHEDULE"
+    ],
+    "GSEPCOND": [
+        "SCHEDULE"
+    ],
+    "SEPCOND": [
+        "SCHEDULE"
+    ],
+    "WSEPCOND": [
+        "SCHEDULE"
+    ],
+    "ACTION": [
+        "SCHEDULE"
+    ],
+    "ACTIONG": [
+        "SCHEDULE"
+    ],
+    "ACTIONR": [
+        "SCHEDULE"
+    ],
+    "ACTIONW": [
+        "SCHEDULE"
+    ],
+    "ACTIONX": [
+        "SCHEDULE"
+    ],
+    "DELAYACT": [
+        "SCHEDULE"
+    ],
+    "ENDACTIO": [
+        "SCHEDULE"
+    ],
+    "ENDACTION": [
+        "SCHEDULE"
+    ],
+    "UDQ": [
+        "SCHEDULE"
+    ],
+    "UDT": [
+        "SCHEDULE"
+    ],
+    "ACTIONC": [
+        "SCHEDULE"
+    ],
+    "APPLYSCRIPT": [
+        "SCHEDULE"
+    ],
+    "WDFAC": [
+        "SCHEDULE"
+    ],
+    "WDFACCOR": [
+        "SCHEDULE"
+    ],
+    "WDFACCORL": [
+        "SCHEDULE"
+    ],
+    "WTRACER": [
+        "SCHEDULE"
+    ],
+    "WSURFACT": [
+        "SCHEDULE"
+    ],
+    "WALKALIN": [
+        "SCHEDULE"
+    ],
+    "WPOLYMER": [
+        "SCHEDULE"
+    ],
+    "WSALT": [
+        "SCHEDULE"
+    ],
+    "WSOLVENT": [
+        "SCHEDULE"
+    ],
+    "WTEMP": [
+        "SCHEDULE"
+    ],
+    "WHTEMP": [
+        "SCHEDULE"
+    ],
+    "WINJTEMP": [
+        "SCHEDULE"
+    ],
+    "WINJWAT": [
+        "SCHEDULE"
+    ],
+    "HEATER": [
+        "SCHEDULE"
+    ],
+    "HEATERL": [
+        "SCHEDULE"
+    ],
+    "WHEATER": [
+        "SCHEDULE"
+    ],
+    "WTEST": [
+        "SCHEDULE"
+    ],
+    "WTESTX": [
+        "SCHEDULE"
+    ],
+    "WELLSTRE": [
+        "SCHEDULE"
+    ],
+    "WELLSTRW": [
+        "SCHEDULE"
+    ],
+    "WELLSTRZ": [
+        "SCHEDULE"
+    ],
+    "WELLSTRV": [
+        "SCHEDULE"
+    ],
+    "WINJMIX": [
+        "SCHEDULE"
+    ],
+    "WINJORD": [
+        "SCHEDULE"
+    ],
+    "WINJW": [
+        "SCHEDULE"
+    ],
+    "WINJZ": [
+        "SCHEDULE"
+    ],
+    "WINJV": [
+        "SCHEDULE"
+    ],
+    "WINJOIL": [
+        "SCHEDULE"
+    ],
+    "WINJGAS": [
+        "SCHEDULE"
+    ],
+    "GINJGAS": [
+        "SCHEDULE"
+    ],
+    "COMPMOBI": [
+        "SCHEDULE"
+    ],
+    "COMPMBIL": [
+        "SCHEDULE"
+    ],
+    "GADVANCE": [
+        "SCHEDULE"
+    ],
+    "GRUPSALE": [
+        "SCHEDULE"
+    ],
+    "GCONSALE": [
+        "SCHEDULE"
+    ],
+    "GRUPFUEL": [
+        "SCHEDULE"
+    ],
+    "WTAKEGAS": [
+        "SCHEDULE"
+    ],
+    "WAVAILIM": [
+        "SCHEDULE"
+    ],
+    "SWINGFAC": [
+        "SCHEDULE"
+    ],
+    "GSWINGF": [
+        "SCHEDULE"
+    ],
+    "GDCQ": [
+        "SCHEDULE"
+    ],
+    "GASYEAR": [
+        "SCHEDULE"
+    ],
+    "GASPERIO": [
+        "SCHEDULE"
+    ],
+    "DCQDEFN": [
+        "SCHEDULE"
+    ],
+    "GDCQECON": [
+        "SCHEDULE"
+    ],
+    "GASBEGIN": [
+        "SCHEDULE"
+    ],
+    "GASEND": [
+        "SCHEDULE"
+    ],
+    "GASMONTH": [
+        "SCHEDULE"
+    ],
+    "WGASPROD": [
+        "SCHEDULE"
+    ],
+    "GASFTARG": [
+        "SCHEDULE"
+    ],
+    "GASFDECR": [
+        "SCHEDULE"
+    ],
+    "GASFCOMP": [
+        "SCHEDULE"
+    ],
+    "WVFPDP": [
+        "SCHEDULE"
+    ],
+    "PICOND": [
+        "SCHEDULE"
+    ],
+    "WPAVE": [
+        "SCHEDULE"
+    ],
+    "WWPAVE": [
+        "SCHEDULE"
+    ],
+    "WPAVEDEP": [
+        "SCHEDULE"
+    ],
+    "WRFT": [
+        "SCHEDULE"
+    ],
+    "WRFTPLT": [
+        "SCHEDULE"
+    ],
+    "SKIP": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SKIPREST": [
+        "SCHEDULE"
+    ],
+    "SKIP100": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SKIP300": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SKIPTNAV": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SKIPOFF": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "SKIPON": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "ENDSKIP": [
+        "RUNSPEC",
+        "GRID",
+        "EDIT",
+        "PROPS",
+        "REGIONS",
+        "SOLUTION",
+        "SUMMARY",
+        "SCHEDULE"
+    ],
+    "DRILPRI": [
+        "SCHEDULE"
+    ],
+    "WDRILPRI": [
+        "SCHEDULE"
+    ],
+    "WDRILTIM": [
+        "SCHEDULE"
+    ],
+    "QDRILL": [
+        "SCHEDULE"
+    ],
+    "GDRILPOT": [
+        "SCHEDULE"
+    ],
+    "WDRILRES": [
+        "SCHEDULE"
+    ],
+    "WORKLIM": [
+        "SCHEDULE"
+    ],
+    "GRUPRIG": [
+        "SCHEDULE"
+    ],
+    "NUPCOL": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "WELLOPTS": [
+        "SCHEDULE"
+    ],
+    "GCONTOL": [
+        "SCHEDULE"
+    ],
+    "WLIFT": [
+        "SCHEDULE"
+    ],
+    "PRORDER": [
+        "SCHEDULE"
+    ],
+    "LIFTOPT": [
+        "SCHEDULE"
+    ],
+    "GLIFTLIM": [
+        "SCHEDULE"
+    ],
+    "GLIFTOPT": [
+        "SCHEDULE"
+    ],
+    "WLIFTOPT": [
+        "SCHEDULE"
+    ],
+    "OPTIONS": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "OPTIONS3": [
+        "RUNSPEC",
+        "SCHEDULE"
+    ],
+    "COMPVAL": [
+        "SCHEDULE"
+    ],
+    "COMPVALL": [
+        "SCHEDULE"
+    ],
+    "WNETDP": [
+        "SCHEDULE"
+    ],
+    "WELLPROD": [
+        "SCHEDULE"
+    ],
+    "GRUPPROD": [
+        "SCHEDULE"
+    ],
+    "WELLCOMP": [
+        "SCHEDULE"
+    ],
+    "SCDPTAB": [
+        "SCHEDULE"
+    ],
+    "SCDPTRAC": [
+        "SCHEDULE"
+    ],
+    "SCDATAB": [
+        "SCHEDULE"
+    ],
+    "WSCTAB": [
+        "SCHEDULE"
+    ],
+    "WSCCLEAN": [
+        "SCHEDULE"
+    ],
+    "WSCCLENL": [
+        "SCHEDULE"
+    ],
+    "WSEGCNTL": [
+        "SCHEDULE"
+    ],
+    "PSEUPRES": [
+        "SCHEDULE"
+    ],
+    "GWRATMUL": [
+        "SCHEDULE"
+    ],
+    "APILIM": [
+        "SCHEDULE"
+    ],
+    "AUTOSAVE": [
+        "SCHEDULE"
+    ],
+    "WELLGR": [
+        "SCHEDULE"
+    ],
+    "SLAVES": [
+        "SCHEDULE"
+    ],
+    "GRUPMAST": [
+        "SCHEDULE"
+    ],
+    "GRUPSLAV": [
+        "SCHEDULE"
+    ],
+    "CSKIN": [
+        "SCHEDULE"
+    ],
+    "WFOAM": [
+        "SCHEDULE"
+    ],
+    "WELLINCL": [
+        "SCHEDULE"
+    ],
+    "WELLDATA": [
+        "SCHEDULE"
+    ],
+    "WELLBRANCH": [
+        "SCHEDULE"
+    ],
+    "AIMPVI": [
+        "SCHEDULE"
+    ],
+    "CALTRAC": [
+        "SCHEDULE"
+    ],
+    "LGRON": [
+        "SCHEDULE"
+    ],
+    "LGROFF": [
+        "SCHEDULE"
+    ],
+    "GMDISBC": [
+        "SOLUTION"
+    ],
+    "GMPSTBC": [
+        "SOLUTION"
+    ],
+    "WLOGDATA": [
+        "SCHEDULE"
+    ],
+    "WSEGHEAT": [
+        "SCHEDULE"
+    ],
+    "GPMAINTX": [
+        "SCHEDULE"
+    ],
+    "WELLREGION": [
+        "SCHEDULE"
+    ],
+    "WELLFIP": [
+        "SCHEDULE"
+    ],
+    "WFIPCOMP": [
+        "SCHEDULE"
+    ],
+    "WFIPIPR": [
+        "SCHEDULE"
+    ],
+    "FTRANS": [
+        "SCHEDULE"
+    ]
+}

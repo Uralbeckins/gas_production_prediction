@@ -1,0 +1,254 @@
+MainParserConfig:
+  keywords_with_special_treatment:
+    - COPY
+    - OPERATER
+    - MINVALUE
+    - MAXVALUE
+  end_keyword: END
+  extensions:
+    - ".vfp"
+    - ".VFP"
+    - ".inc"
+    - ".INC"
+    - ".grdecl"
+    - ".GRDECL"
+    - ".map"
+    - ".MAP"
+    - ".data"
+    - ".DATA"
+  parsers:
+    - UDQParser
+    - PVDGParser
+    - WECONParser
+    - WEFACParser
+    - VFPPRODParser
+    - INCLUDEParser
+    - GRUPTREEParser
+    - DATESParser
+    - TSTEPParser
+    - RESTARTParser
+    - WELSPECSParser
+    - BRANPROPParser
+    - COMPDATParser
+    - WPIMULTParser
+    - WDFACParser
+    - WCONPRODParser
+    - COMPLUMPParser
+    - WVFPDPParser
+    - SATNUMParser
+    - DIMENSParser
+    - SGFNParser
+    - SWFNParser
+    - WCONHISTParser
+    - WELOPENParser
+    - GEFACParser
+    - PVTWParser
+    - GRAVITYParser
+    - SWATINITParser
+    - STARTParser
+    - GCONPRODParser
+    - NTGParser
+    - ZCORNParser
+    - ACTNUMParser
+    - MAPAXESParser
+    - COORDParser
+    - PERMXParser
+    - POROParser
+    - PERMYParser
+    - PERMZParser
+    - COPYParser
+    - MINVALUEParser
+    - MAXVALUEParser
+    - OPERATERParser
+    - OPERNUMParser
+    - SWLParser
+    - ROCKNUMParser
+    - ROCKTABParser
+    - EQLNUMParser
+    - EQUILParser
+    - ARRParser
+    - ARITHMETICParser
+    - FIPNUMParser
+    - NODEPROPParser
+    - COMPOFFParser
+    - VFPCHKParser
+    - WVFPEXPParser
+    - NETBALANParser
+    - GCONSUMPParser
+    - NWATREMParser
+    - WTESTParser
+    - GECONParser
+    - WORKTHPParser
+    - WORKLIMParser
+    - NETCOMPAParser
+    - PVTNUMParser
+
+RESTARTParserConfig:
+  keyword: RESTART  
+DATESParserConfig:
+  keyword: DATES
+TSTEPParserConfig:
+  keyword: TSTEP
+VFPPRODParserConfig:
+  keyword: VFPPROD
+PVDGParserConfig:
+  keyword: PVDG
+WECONParserConfig:
+  keyword: WECON
+WEFACParserConfig:
+  keyword: WEFAC
+UDQParserConfig:
+  keyword: UDQ
+INCLUDEParserConfig:
+  keyword: INCLUDE
+WELSPECSParserConfig:
+  keyword: WELSPECS
+BRANPROPParserConfig:
+  keyword: BRANPROP
+GRUPTREEParserConfig:
+  keyword: GRUPTREE
+COMPDATParserConfig:
+  keyword: COMPDAT
+WPIMULTParserConfig:
+  keyword: WPIMULT
+WDFACParserConfig:
+  keyword: WDFAC
+WCONPRODParserConfig:
+  keyword: WCONPROD
+COMPLUMPParserConfig:
+  keyword: COMPLUMP
+WVFPDPParserConfig:
+  keyword: WVFPDP
+SATNUMParserConfig:
+  keyword: SATNUM
+  split: False
+DIMENSParserConfig:
+  keyword: DIMENS
+SGFNParserConfig:
+  keyword: SGFN
+SWFNParserConfig:
+  keyword: SWFN
+WCONHISTParserConfig:
+  keyword: WCONHIST
+WELOPENParserConfig:
+  keyword: WELOPEN
+PVTWParserConfig:
+  keyword: PVTW
+GEFACParserConfig:
+  keyword: GEFAC
+SWATINITParserConfig:
+  keyword: SWATINIT
+  split: False
+STARTParserConfig:
+  keyword: START
+GRAVITYParserConfig:
+  keyword: GRAVITY
+GCONPRODParserConfig:
+  keyword: GCONPROD
+NTGParserConfig:
+  keyword: NTG
+  split: False
+ZCORNParserConfig:
+  keyword: ZCORN
+  split: False
+ACTNUMParserConfig:
+  keyword: ACTNUM
+  split: False
+MAPAXESParserConfig:
+  keyword: MAPAXES
+  split: False
+COORDParserConfig:
+  keyword: COORD
+  split: False
+PERMXParserConfig:
+  keyword: PERMX
+  split: False
+PERMYParserConfig:
+  keyword: PERMY
+  split: False
+PERMZParserConfig:
+  keyword: PERMZ
+  split: False
+POROParserConfig:
+  keyword: PORO
+  split: False
+COPYParserConfig:
+  keyword: COPY
+MINVALUEParserConfig:
+  keyword: MINVALUE
+MAXVALUEParserConfig:
+  keyword: MAXVALUE
+OPERATERParserConfig:
+  keyword: OPERATER
+OPERNUMParserConfig:
+  keyword: OPERNUM
+  split: False
+SWLParserConfig:
+  keyword: SWL
+  split: False
+ROCKNUMParserConfig:
+  keyword: ROCKNUM
+  split: False
+ROCKTABParserConfig:
+  keyword: ROCKTAB
+EQLNUMParserConfig:
+  keyword: EQLNUM
+  split: False
+EQUILParserConfig:
+  keyword: EQUIL
+ARRParserConfig:
+  keyword: ARR
+  split: False
+ARITHMETICParserConfig:
+  keyword: ARITHMETIC
+  split: False
+FIPNUMParserConfig:
+  keyword: FIPNUM
+  split: False
+NODEPROPParserConfig:
+  keyword: NODEPROP
+COMPOFFParserConfig:
+  keyword: COMPOFF
+VFPCHKParserConfig:
+  keyword: VFPCHK
+WVFPEXPParserConfig:
+  keyword: WVFPEXP
+NETBALANParserConfig:
+  keyword: NETBALAN
+GCONSUMPParserConfig:
+  keyword: GCONSUMP
+NWATREMParserConfig:
+  keyword: NWATREM
+WTESTParserConfig:
+  keyword: WTEST
+GECONParserConfig:
+  keyword: GECON
+WORKTHPParserConfig:
+  keyword: WORKTHP
+WORKLIMParserConfig:
+  keyword: WORKLIM
+NETCOMPAParserConfig:
+  keyword: NETCOMPA
+PVTNUMParserConfig:
+  keyword: PVTNUM
+  split: False
+
+
+RSMParserConfig:
+  extensions:
+    - '.rsm'
+    - '.RSM'
+  end_of_file_offset: 0
+
+RSMParserParallelConfig:
+  extensions:
+    - '.rsm'
+    - '.RSM'
+  
+UNSMRYParserConfig:
+  extensions:
+    - '.smspec'
+    - '.unsmry'
+
+OutsolTsMapsParserConfig:
+  resfile_name: outsol_ts_maps
